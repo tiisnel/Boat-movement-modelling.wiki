@@ -108,20 +108,20 @@ Program is also printing out after each time unit:  X“(x-coordinate of the boa
 # Materials used in this research:
 
 
-[1] http://eodg.atm.ox.ac.uk/user/dudhia/rowing/physics/basics.html   (`<br>`)
-[2] https://www.rowinginmotion.com/designing-measurement-system-rowing-force-power-oar/   (`<br>`)
-[3] http://zonalandeducation.com/mstm/physics/mechanics/forces/newton/mightyFEqMA/mightyFEqMA.html   (`<br>`)
-[4] http://vfedun.staff.shef.ac.uk/Integration%20and%20Differential%20Equations/ACS123_lecture_4.html   (`<br>`)
-[5] https://en.wikipedia.org/wiki/Ship_resistance_and_propulsion   (`<br>`)
-[6] https://en.wikipedia.org/wiki/Skin_friction_drag   (`<br>`)
-[7] https://www.concept2.com/service/monitors/pm3/how-to-use/understanding-stroke-rate   (`<br>`)
-[8] https://se.mathworks.com/matlabcentral/answers/338902-repeating-sequence-error   (`<br>`)
-[9] https://en.wikipedia.org/wiki/List_of_world_records_in_rowing   (`<br>`)
-[10] https://www.dummies.com/education/science/physics/how-to-find-vector-components/   (`<br>`)
-[11] https://pdfs.semanticscholar.org/2311/bc69fcefdfc9f589fbcbafa333d851b6b7db.pdf   (`<br>`)
-[12] https://en.wikipedia.org/wiki/Center_of_percussion   (`<br>`)
-[13] https://physics.stackexchange.com/questions/147870/will-an-object-rotate-when-we-apply-a-force-to-it   (`<br>`)
-[14] https://en.wikipedia.org/wiki/Torque      (`<br>`)
-[15] http://www.cplusplus.com/reference/cmath/atan2/   (`<br>`)
-[16] https://ubuntuforums.org/showthread.php?t=2395629 (`<br>`)
+* [1] http://eodg.atm.ox.ac.uk/user/dudhia/rowing/physics/basics.html   
+* [2] https://www.rowinginmotion.com/designing-measurement-system-rowing-force-power-oar/ 
+* [3] http://zonalandeducation.com/mstm/physics/mechanics/forces/newton/mightyFEqMA/mightyFEqMA.html  
+* [4] http://vfedun.staff.shef.ac.uk/Integration%20and%20Differential%20Equations/ACS123_lecture_4.html  
+* [5] https://en.wikipedia.org/wiki/Ship_resistance_and_propulsion   
+* [6] https://en.wikipedia.org/wiki/Skin_friction_drag   
+* [7] https://www.concept2.com/service/monitors/pm3/how-to-use/understanding-stroke-rate   
+* [8] https://se.mathworks.com/matlabcentral/answers/338902-repeating-sequence-error  
+* [9] https://en.wikipedia.org/wiki/List_of_world_records_in_rowing  
+* [10] https://www.dummies.com/education/science/physics/how-to-find-vector-components/  
+* [11] https://pdfs.semanticscholar.org/2311/bc69fcefdfc9f589fbcbafa333d851b6b7db.pdf  
+* [12] https://en.wikipedia.org/wiki/Center_of_percussion   
+* [13] https://physics.stackexchange.com/questions/147870/will-an-object-rotate-when-we-apply-a-force-to-it 
+* [14] https://en.wikipedia.org/wiki/Torque      
+* [15] http://www.cplusplus.com/reference/cmath/atan2/   
+* [16] https://ubuntuforums.org/showthread.php?t=2395629 
 
